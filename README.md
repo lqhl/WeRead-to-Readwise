@@ -1,5 +1,7 @@
 # WeRead-to-Readwise
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 ## 简介
 
 这个工具用于解析微信读书的笔记文件，并将其转换为符合 Readwise 格式的 CSV 文件。你可以使用这个工具将微信读书中的高亮和笔记导出为一个 CSV 文件，方便导入到 Readwise 进行进一步处理和分析。
